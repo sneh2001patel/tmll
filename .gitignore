@@ -12,3 +12,6 @@
 .env
 # TMLL trace cache
 .tmll_cache/
+
+# TMLL RAG index (generated from rag/knowledge)
+rag/storage/
