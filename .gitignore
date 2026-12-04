@@ -7,6 +7,9 @@
 /dist/
 /*.egg-info/
 
+# TMLL RAG index (generated from rag/knowledge)
+rag/storage/
+
 *.DS_Store
 
 .env
