@@ -82,6 +82,7 @@ RAW_VERSION = _source_hash([_HERE / "tmll_control_flow_probe.py"])
 DERIVED_VERSION = _source_hash(
     [
         _HERE / "tmll_control_flow_probe.py",
+        _HERE / "tmll_assistant_service.py",
         _HERE / "periodic_jitter_probe.py",
     ]
 )
